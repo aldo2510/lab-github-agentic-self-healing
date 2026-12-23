@@ -17,7 +17,7 @@ permissions:
 tools:
   github:
     toolsets: [actions, repos, pull_requests]
-  agentic-workflows: {}
+  agentic-workflows:
 
 safe-outputs:
   create-pull-request:
